@@ -16,7 +16,7 @@ Code and data for the systematic review and meta-analysis:
 - [Gitta Wörtwein](https://researchprofiles.ku.dk/en/persons/gitta-w%C3%B6rtwein/)
 - [Michael E. Benros](https://researchprofiles.ku.dk/da/persons/jrd819-jrd819/)
 
-A scientific paper based on this work is under review at [Brain, Behavior, and Immunity](https://www.sciencedirect.com/journal/brain-behavior-and-immunity).
+The manuscript associated with this repository was accepted for publication in [Brain, Behavior, and Immunity](https://www.sciencedirect.com/journal/brain-behavior-and-immunity) on 23 December 2026.
 
 ---
 
@@ -257,7 +257,4 @@ analyses are included.
 ---
 ## Citation and archived version
 
-A version of the repository corresponding to the final published manuscript
-will be archived on Zenodo.
-
-The Zenodo DOI and recommended citation will be added following first revision/acceptance.
+A version of the repository corresponding to the accepted manuscript is archived on Zenodo.
