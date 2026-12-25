@@ -17,8 +17,8 @@ Code and data for the systematic review and meta-analysis:
 - [Michael E. Benros](https://researchprofiles.ku.dk/da/persons/jrd819-jrd819/)
 
 A [scientific paper](https://doi.org/10.1016/j.bbi.2026.107357) 
-associated with this repository was accepted for publication in [Brain, Behavior, and Immunity](https://www.sciencedirect.com/journal/brain-behavior-and-immunity) on 23 December 2026.
-
+associated with this repository was accepted for publication in [Brain, Behavior, and Immunity](https://www.sciencedirect.com/journal/brain-behavior-and-immunity) (received 23 August 2026, revised 10 December 2026, accepted 23 December 2026,
+available online 24 December 2026).
 ---
 
 ## Overview
@@ -203,7 +203,7 @@ analysis scripts; the HTML files provide rendered snapshots of their output.
 To reproduce the publicly available analyses:
 
 1. Clone the repository.
-2. Open `Butyrate-as-Treatment-for-Mental-Disorders.Rproj` in RStudio.
+2. In RStudio, create a project in the repository folder.
 3. Open the relevant entry-point report:
    - `reports_pico2/00_run_all.Rmd`
    - `reports_pico3/00_run_all.Rmd`
@@ -257,5 +257,12 @@ analyses are included.
 
 ---
 ## Citation and archived version
+If you use the code or data, please cite the article:
 
-A version of the repository corresponding to the accepted manuscript is archived on Zenodo.
+Færge S, Rømer TB, Christensen RHB, Wörtwein G, Benros ME. Butyrate as a
+treatment for mental disorders: A systematic review and meta-analysis of
+clinical and pre-clinical studies. Brain Behav Immun. 2026:107357.
+https://doi.org/10.1016/j.bbi.2026.107357
+
+The version of this repository corresponding to the accepted manuscript is
+archived on Zenodo: https://doi.org/10.5281/zenodo.25629187
