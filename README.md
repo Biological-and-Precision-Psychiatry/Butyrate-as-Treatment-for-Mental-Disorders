@@ -16,9 +16,9 @@ Code and data for the systematic review and meta-analysis:
 - [Gitta Wörtwein](https://researchprofiles.ku.dk/en/persons/gitta-w%C3%B6rtwein/)
 - [Michael E. Benros](https://researchprofiles.ku.dk/da/persons/jrd819-jrd819/)
 
-A [scientific paper](https://doi.org/10.1016/j.bbi.2026.107357) 
-associated with this repository was accepted for publication in [Brain, Behavior, and Immunity](https://www.sciencedirect.com/journal/brain-behavior-and-immunity) (received 23 August 2026, revised 10 December 2026, accepted 23 December 2026,
+A [scientific paper](https://doi.org/10.1016/j.bbi.2026.107357) associated with this repository was accepted for publication in [Brain, Behavior, and Immunity](https://www.sciencedirect.com/journal/brain-behavior-and-immunity) (received 23 August 2026, revised 10 December 2026, accepted 23 December 2026,
 available online 24 December 2026).
+
 ---
 
 ## Overview
@@ -229,7 +229,7 @@ analyses are included.
 
 ## Requirements
 
-- [R](https://www.r-project.org/)
+- [R](https://www.r-project.org/) (analyses were run in R 4.3.2, with meta 8.3-0 and metafor 5.0-1)
 - [RStudio](https://posit.co/download/rstudio-desktop/) (optional but recommended)
 - Required R packages all available on [CRAN](https://cran.r-project.org/) are explicitly loaded in each of the R-scripts
 
