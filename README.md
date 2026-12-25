@@ -1,10 +1,10 @@
-[![DOI](https://zenodo.org/badge/TBD.svg)]()
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25629187.svg)](https://doi.org/10.5281/zenodo.25629187)
 
 # Butyrate as a Treatment for Mental Disorders
 
 Code and data for the systematic review and meta-analysis:
 
-**Butyrate as a Treatment for Mental Disorders: A Systematic Review and Meta-Analysis of Clinical and Pre-clinical Studies**
+[**Butyrate as a Treatment for Mental Disorders: A Systematic Review and Meta-Analysis of Clinical and Pre-clinical Studies**](https://doi.org/10.1016/j.bbi.2026.107357)
 
 ---
 
@@ -16,7 +16,8 @@ Code and data for the systematic review and meta-analysis:
 - [Gitta Wörtwein](https://researchprofiles.ku.dk/en/persons/gitta-w%C3%B6rtwein/)
 - [Michael E. Benros](https://researchprofiles.ku.dk/da/persons/jrd819-jrd819/)
 
-The manuscript associated with this repository was accepted for publication in [Brain, Behavior, and Immunity](https://www.sciencedirect.com/journal/brain-behavior-and-immunity) on 23 December 2026.
+A [scientific paper](https://doi.org/10.1016/j.bbi.2026.107357) 
+associated with this repository was accepted for publication in [Brain, Behavior, and Immunity](https://www.sciencedirect.com/journal/brain-behavior-and-immunity) on 23 December 2026.
 
 ---
 
