@@ -21,6 +21,20 @@ available online 24 December 2026).
 
 ---
 
+## Citation 
+
+To cite the paper, code or data, please cite:
+
+Færge S, Rømer TB, Christensen RHB, Wörtwein G, Benros ME. Butyrate as a
+treatment for mental disorders: A systematic review and meta-analysis of
+clinical and pre-clinical studies. Brain Behav Immun. 2026:107357.
+https://doi.org/10.1016/j.bbi.2026.107357
+
+The version of this repository corresponding to the accepted manuscript is
+archived on Zenodo: https://doi.org/10.5281/zenodo.25629187
+
+---
+
 ## Overview
 
 This repository contains the publicly shareable data and R code used for the
@@ -255,14 +269,3 @@ analyses are included.
   plot, run the corresponding plotting chunk individually; later plotting
   chunks may overwrite the same test file.
 
----
-## Citation and archived version
-If you use the code or data, please cite the article:
-
-Færge S, Rømer TB, Christensen RHB, Wörtwein G, Benros ME. Butyrate as a
-treatment for mental disorders: A systematic review and meta-analysis of
-clinical and pre-clinical studies. Brain Behav Immun. 2026:107357.
-https://doi.org/10.1016/j.bbi.2026.107357
-
-The version of this repository corresponding to the accepted manuscript is
-archived on Zenodo: https://doi.org/10.5281/zenodo.25629187
